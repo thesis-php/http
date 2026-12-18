@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace Thesis\Http\Body;
+namespace Thesis\Http\BodyReader;
 
-use Thesis\Http\Body\Internal\FileReader;
-use Thesis\Http\Body\Internal\OpenedFile;
+use Thesis\Http\BodyReader\Internal\FileReader;
+use Thesis\Http\BodyReader\Internal\OpenedFile;
 use Thesis\Io\ReadFailed;
 
 /**

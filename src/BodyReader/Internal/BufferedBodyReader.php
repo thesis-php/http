@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Thesis\Http\Body\Internal;
+namespace Thesis\Http\BodyReader\Internal;
 
 use Thesis\Http\BodyReader;
 

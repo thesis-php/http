@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace Thesis\Http\Body;
+namespace Thesis\Http\BodyReader;
 
 use Thesis\Http\BodyReader;
 use Thesis\Http\Headers;
@@ -12,7 +12,7 @@ use const Thesis\Http\EMPTY_HEADERS;
  * @api
  * @phpstan-import-type HeadersInput from Headers
  */
-final class InMemory implements BodyReader
+final class Bytes implements BodyReader
 {
     public int $size {
         get => \strlen($this->bytes);

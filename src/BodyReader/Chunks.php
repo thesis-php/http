@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace Thesis\Http\Body;
+namespace Thesis\Http\BodyReader;
 
 use Thesis\Async\Cancelled;
 use Thesis\Http\BodyReader;
 use Thesis\Http\Headers;
-use Thesis\Io\ExclusiveReader;
+use Thesis\Io\Reader;
 use Thesis\Io\ReadFailed;
 use Thesis\Io\StreamClosed;
 use const Thesis\Http\EMPTY_HEADERS;
@@ -19,7 +19,7 @@ use const Thesis\Http\EMPTY_HEADERS;
  *
  * @phpstan-type ChunkGenerator = \Generator<mixed, string, mixed, void|Headers>
  */
-final class Chunks extends ExclusiveReader implements BodyReader
+final class Chunks extends Reader\Exclusive implements BodyReader
 {
     public ?int $size {
         get => null;

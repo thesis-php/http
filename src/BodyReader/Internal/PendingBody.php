@@ -2,9 +2,8 @@
 
 declare(strict_types=1);
 
-namespace Thesis\Http\Body\Internal;
+namespace Thesis\Http\BodyReader\Internal;
 
-use Thesis\Http\Body\InMemory;
 use Thesis\Http\BodyReader;
 use const Thesis\Http\EMPTY_BODY;
 
@@ -39,7 +38,7 @@ final class PendingBody
             return EMPTY_BODY;
         }
 
-        return \is_string($body) ? new InMemory($body) : $body;
+        return \is_string($body) ? new BodyReader\Bytes($body) : $body;
     }
 
     public function close(): void
